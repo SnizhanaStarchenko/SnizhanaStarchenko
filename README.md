@@ -23,7 +23,7 @@ My CV
 
 **Project overview:** End-to-end manual functional testing of the [SauceDemo](https://saucedemo.com) e-commerce web application across multiple user roles (`standard_user`, `problem_user`, `locked_out_user`, `error_user`).
 
-**Tools:** Chrome DevTools, Google Sheets, Qase, Jira.
+**Tools:** Chrome DevTools, Google Sheets, Qase, Jira, VS Code, Git, Github.
 
 **Testing scope:**
 * **Authentication & Session Management** (Login, Logout, Role-based access)
