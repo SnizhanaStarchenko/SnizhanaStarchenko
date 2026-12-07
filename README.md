@@ -1,6 +1,6 @@
 [![Header](https://raw.githubusercontent.com/SnizhanaStarchenko/SnizhanaStarchenko/main/assets/header.jpg)](https://www.linkedin.com/in/snizhanastarchenko/)
 
-## I’m an aspiring Manual QA Engineer with a solid theoretical foundation and hands-on experience in software testing.
+## Manual QA Engineer with a solid theoretical foundation and hands-on experience in software testing.
 
 My CV
 
@@ -19,26 +19,20 @@ My CV
 ![SOAPUI](https://img.shields.io/badge/SOAPUI-153F54?logo=smartbear)
 
 ### QA Projects
-### 1. SauceDemo — Manual Testing
+### 1. SauceDemo - Manual Testing
+**Project Overview:** Manual functional testing of the [SauceDemo](https://www.saucedemo.com/) e-commerce web application. The project focuses on core user flows, including authentication, product browsing, shopping cart operations, and checkout. Testing covers `standard_user` and `locked_out_user` accounts.
 
-**Project overview:** End-to-end manual functional testing of the [SauceDemo](https://saucedemo.com) e-commerce web application across multiple user roles (`standard_user`, `problem_user`, `locked_out_user`, `error_user`).
-
-**Tools:** Chrome DevTools, Google Sheets, Qase, Jira, VS Code, Git, Github.
-
-**Testing scope:**
-* **Authentication & Session Management** (Login, Logout, Role-based access)
-* **Products / Inventory** (Product cards, Sorting, Item details)
-* **Shopping Cart** (Add/Remove items, Cart badge counter, State persistence)
-* **Checkout Flow** (Form validation, Price & Tax calculation, Order completion)
-* **Navigation & UI** (Sidebar menu, Reset App State, Footer links)
+**Tools:** Google Chrome, Chrome DevTools, Google Sheets, Qase, Jira, VS Code, Git, Github.
 
 **Test Documentation:**
-* [Requirements](./docs/requirements.md) — reconstructed user stories & acceptance criteria
-* [Test Plan](./docs/test-plan.md) — scope, strategy, test environment, and entry/exit criteria
-* [Checklists](./docs/checklists.md) — smoke and functional test coverage
-* [Test Cases](./docs/test-cases.md) — detailed positive and negative scenarios
-* [Bug Reports](./docs/bug-reports.md) — documented defects with steps, severity, and screenshots
-* [Test Summary Report](./docs/test-summary-report.md) — execution metrics and release readiness summary
+* [Requirements](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/requirements/Requirements.md) - functional requirements describing the expected application behavior.
+* [Test Plan](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-plan/TestPlan.md) - testing scope, objectives, approach, environment, and entry/exit criteria.
+* Test Checklists - lists of testing conditions and scenarios.
+* Test Cases - detailed positive and negative test scenarios with steps and expected results.
+* Bug Reports - documented defects with reproduction steps, severity, and priority.
+* Requirements Traceability Matrix (RTM) - mapping between requirements and test cases.
+* Test Summary Report - overview of test execution, coverage, identified defects, and testing results.
+
 
 
 Follow me
