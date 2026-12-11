@@ -1,6 +1,6 @@
 [![Header](https://raw.githubusercontent.com/SnizhanaStarchenko/SnizhanaStarchenko/main/assets/header.jpg)](https://www.linkedin.com/in/snizhanastarchenko/)
 
-## Manual QA Engineer with a solid theoretical foundation and hands-on experience in software testing.
+## Manual QA Engineer with a solid theoretical foundation and hands-on practice in software testing.
 
 My CV
 
