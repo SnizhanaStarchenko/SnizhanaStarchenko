@@ -22,7 +22,7 @@ My CV
 ### 1. SauceDemo - Manual Testing
 **Project Overview:** Manual functional testing of the [SauceDemo](https://www.saucedemo.com/) e-commerce web application. The project focuses on core user flows, including authentication, product browsing, shopping cart operations, and checkout. Testing covers `standard_user` and `locked_out_user` accounts.
 
-**Tools:** Google Chrome, Chrome DevTools, Google Sheets, Qase, Jira, VS Code, Git, Github.
+**Tools:** Google Chrome, Google Sheets, Qase, Jira, VS Code, Git, Github.
 
 **Test Documentation:**
 * [Requirements](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/requirements/Requirements.md) - functional requirements describing the expected application behavior.
@@ -30,7 +30,7 @@ My CV
 * [Test Checklists](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/checklists/TestChecklist.pdf) - lists of testing conditions and scenarios.
 * Test Cases - detailed positive and negative test scenarios with steps and expected results.
 * Bug Reports - documented defects with reproduction steps, severity, and priority.
-* Requirements Traceability Matrix (RTM) - mapping between requirements and test cases.
+* [Requirements Traceability Matrix (RTM)](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/rtm/RequirementsTraceabilityMatrix.md) - mapping between requirements and test cases.
 * Test Summary Report - overview of test execution, coverage, identified defects, and testing results.
 
 
