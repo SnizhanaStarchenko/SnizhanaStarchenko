@@ -28,10 +28,10 @@ My CV
 * [Requirements](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/requirements/Requirements.md) - functional requirements describing the expected application behavior.
 * [Test Plan](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-plan/TestPlan.md) - testing scope, objectives, approach, environment, and entry/exit criteria.
 * [Test Checklists](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/checklists/TestChecklist.pdf) - lists of testing conditions and scenarios.
-* Test Cases - detailed positive and negative test scenarios with steps and expected results.
-* Bug Reports - documented defects with reproduction steps, severity, and priority.
+* [Test Cases](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-cases/TestCases.md) - detailed positive and negative test scenarios with steps and expected results.
+* [Bug Reports](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/bug-reports/BugReports.md) - documented defects with reproduction steps, severity, and priority.
 * [Requirements Traceability Matrix (RTM)](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/rtm/RequirementsTraceabilityMatrix.md) - mapping between requirements and test cases.
-* Test Summary Report - overview of test execution, coverage, identified defects, and testing results.
+* [Test Summary Report](https://github.com/SnizhanaStarchenko/SauceDemo-Manual-Testing/blob/main/test-summary/TestSummaryReport.md) - overview of test execution, coverage, identified defects, and testing results.
 
 
 
